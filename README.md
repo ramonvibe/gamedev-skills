@@ -7,6 +7,7 @@
   <img alt="Em desenvolvimento" src="https://img.shields.io/badge/status-em_desenvolvimento-f2735f">
   <img alt="23 skills" src="https://img.shields.io/badge/skills-23-1f2328">
   <img alt="1 de 36 tópicos" src="https://img.shields.io/badge/tópicos-1_de_36-1f2328">
+  <img alt="Licença MIT" src="https://img.shields.io/badge/licença-MIT-2da44e">
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white">
   <img alt="Qualquer engine" src="https://img.shields.io/badge/engine-qualquer-1f2328">
 </p>
@@ -105,4 +106,4 @@ sincronizar.sh              copia a versão de trabalho para este repositório
 - Nenhuma skill foi testada com modelos, dentro de uma engine ou com jogadores. O verificador da skill-maker não aponta erros, mas isso não prova que elas melhoram o resultado.
 - Os exemplos de código (incluindo Luau, da camada Roblox) não foram executados. Valores numéricos de exemplo não são recomendações de ajuste.
 - Pontos da pesquisa que precisam de conferência na fonte estão marcados nas próprias referências e em `skills/_lab/*/fontes.md`.
-- Ainda não foi escolhida uma licença. Não presuma direitos de redistribuição até a inclusão de uma.
+- Licença [MIT](LICENSE): use, modifique e redistribua à vontade, mantendo o aviso de copyright.
