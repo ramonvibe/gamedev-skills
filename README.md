@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="gamedev-skills, em desenvolvimento. Skills de desenvolvimento de jogos para o Claude, com núcleo para qualquer engine e camada Roblox." width="100%">
+  <img src="assets/banner-light.svg" alt="gamedev-skills, em desenvolvimento. Skills de desenvolvimento de jogos para o Claude, para qualquer gênero e qualquer engine." width="100%">
 </picture>
 
 <p align="center">
@@ -8,17 +8,19 @@
   <img alt="23 skills" src="https://img.shields.io/badge/skills-23-1f2328">
   <img alt="1 de 36 tópicos" src="https://img.shields.io/badge/tópicos-1_de_36-1f2328">
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white">
-  <img alt="Roblox" src="https://img.shields.io/badge/Roblox-Luau-00A2FF?logo=roblox&logoColor=white">
+  <img alt="Qualquer engine" src="https://img.shields.io/badge/engine-qualquer-1f2328">
 </p>
 
-<p align="center"><i>EN: Game development skills for Claude, researched topic by topic. Each skill has an engine-agnostic core and a separate Roblox reference. Work in progress: the first topic (game feel, camera and controls) is drafted as 23 skills; 35 more topics are planned.</i></p>
+<p align="center"><i>EN: Game development skills for Claude, researched topic by topic, for any genre and any engine: platformers, shooters, horror, action RPGs, strategy, cozy games and more. Work in progress: the first topic (game feel, camera and controls) is drafted as 23 skills; 35 more topics are planned.</i></p>
 
 ---
 
 > [!WARNING]
-> **Em desenvolvimento.** Só o primeiro dos 36 tópicos virou skills, e elas ainda são **rascunhos conferidos**: passam no verificador, mas não foram testadas com modelos, no Roblox Studio nem com jogadores. Os exemplos em Luau não foram executados. Nomes, divisões e conteúdo ainda podem mudar.
+> **Em desenvolvimento.** Só o primeiro dos 36 tópicos virou skills, e elas ainda são **rascunhos conferidos**: passam no verificador, mas não foram testadas com modelos, dentro de uma engine nem com jogadores. Os exemplos de código não foram executados. Nomes, divisões e conteúdo ainda podem mudar.
 
-Skills de desenvolvimento de jogos para o Claude, feitas com a [skill-maker](https://github.com/ramonvibe/skill-maker) a partir de pesquisa aprofundada em cada tópico. O foco é um jogo no Roblox, mas com o mesmo nível de exigência de qualquer outro jogo: cada skill tem um **núcleo que vale para qualquer engine** e o Roblox fica em `references/roblox.md`, separado.
+Skills de desenvolvimento de jogos para o Claude, feitas com a [skill-maker](https://github.com/ramonvibe/skill-maker) a partir de pesquisa aprofundada em cada tópico. Valem para **qualquer tipo de jogo**, de plataforma 2D a shooter competitivo, de terror a RPG de ação, estratégia e jogos cozy, e para **qualquer engine**: o conhecimento é de design e de técnica, com unidades, tempos e fórmulas que você leva para Unity, Godot, Unreal ou o motor que for.
+
+As fontes vêm da indústria toda: palestras da GDC, postmortems, artigos acadêmicos, guias de acessibilidade (WCAG, Xbox) e documentação de plataformas, com o que foi conferido separado do que ainda é hipótese.
 
 ## Como as skills são divididas
 
@@ -44,6 +46,12 @@ Toda especialização tem uma seção **sensação → técnicas**: o que o cont
 - **`game-juice`**: hit stop, screen shake, squash and stretch, recoil, flashes, trails, partículas, som e vibração, com limites de conforto e de acessibilidade (WCAG para flashes).
 
 </details>
+
+## Camadas específicas por plataforma
+
+O núcleo de cada skill não depende de engine. Quando uma plataforma tem APIs, limites ou armadilhas próprias, isso vai para uma referência separada dentro da skill, lida só quando o projeto usa aquela plataforma. Assim, dá para adicionar outra engine sem reescrever nada.
+
+Hoje existe uma camada: **Roblox** (`references/roblox.md`), com Luau, APIs do Roblox, replicação e particularidades de mobile e console, porque é a plataforma do primeiro jogo feito com estas skills.
 
 ## Roteiro
 
@@ -82,7 +90,7 @@ Instale só o que for usar. Com muitas skills instaladas, o Claude Code pode cor
 
 ```text
 skills/
-├── camera-base/            uma pasta por skill: SKILL.md + references/ (com roblox.md)
+├── camera-base/            uma pasta por skill: SKILL.md + references/
 ├── …
 └── _lab/                   fora das skills: contrato, fontes e versões de cada uma,
                             cobertura dos 260 subtópicos, plano da coleção e ferramentas
@@ -94,7 +102,7 @@ sincronizar.sh              copia a versão de trabalho para este repositório
 
 ## Limitações atuais
 
-- Nenhuma skill foi testada com modelos, no Roblox Studio ou com jogadores. O verificador da skill-maker não aponta erros, mas isso não prova que elas melhoram o resultado.
-- Os exemplos em Luau não foram executados. Valores numéricos de exemplo não são recomendações de ajuste.
+- Nenhuma skill foi testada com modelos, dentro de uma engine ou com jogadores. O verificador da skill-maker não aponta erros, mas isso não prova que elas melhoram o resultado.
+- Os exemplos de código (incluindo Luau, da camada Roblox) não foram executados. Valores numéricos de exemplo não são recomendações de ajuste.
 - Pontos da pesquisa que precisam de conferência na fonte estão marcados nas próprias referências e em `skills/_lab/*/fontes.md`.
 - Ainda não foi escolhida uma licença. Não presuma direitos de redistribuição até a inclusão de uma.
